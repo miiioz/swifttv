@@ -104,7 +104,7 @@ def test(item):
     return item, network, decode, round(time.monotonic()-started,1)
 
 GROUP_ORDER = (
-    "📺 央视频道", "📡 卫视频道", "🌊 港·澳·台", "🌐 国际新闻",
+    "📺 央视频道", "📡 卫视频道", "☘️ 浙江频道", "🌊 港·澳·台", "🌐 国际新闻",
     "🎬 电影频道", "🏀 体育频道", "🪁 动画频道", "🇳🇿 新西兰频道",
 )
 

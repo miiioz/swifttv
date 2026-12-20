@@ -118,5 +118,89 @@
     "logo": "https://www.tvchinese.net/uploads/tv/jiangxi.jpg",
     "logo_source": "iptv-org channel metadata",
     "tvg_name": "江西电影"
+  },
+  {
+    "name": "河北卫视",
+    "group": "📡 卫视频道",
+    "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+    "web": "https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "河北卫视",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "河北卫视"
+  },
+  {
+    "name": "内蒙古卫视",
+    "group": "📡 卫视频道",
+    "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+    "web": "https://www.nmtv.cn/liveBroadcast",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "内蒙古卫视",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "内蒙古卫视"
+  },
+  {
+    "name": "浙江经济生活",
+    "group": "☘️ 浙江频道",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+    "web": "https://zmtv.cztv.com/cmsh5-share/prod/cztv-tvLive/index.html?pageId=101",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "浙江经济生活",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江经济生活"
+  },
+  {
+    "name": "浙江教科影视",
+    "group": "☘️ 浙江频道",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+    "web": "https://zmtv.cztv.com/cmsh5-share/prod/cztv-tvLive/index.html?pageId=101",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "浙江教科影视",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E6%95%99%E7%A7%91%E5%BD%B1%E8%A7%86.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江教科影视"
+  },
+  {
+    "name": "浙江新闻",
+    "group": "☘️ 浙江频道",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+    "web": "https://zmtv.cztv.com/cmsh5-share/prod/cztv-tvLive/index.html?pageId=101",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名；原列表名称 浙江公共新闻",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "浙江新闻",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E6%96%B0%E9%97%BB.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江新闻"
+  },
+  {
+    "name": "浙江少儿",
+    "group": "☘️ 浙江频道",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+    "web": "https://zmtv.cztv.com/cmsh5-share/prod/cztv-tvLive/index.html?pageId=101",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "浙江少儿",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江少儿"
+  },
+  {
+    "name": "之江纪录",
+    "group": "☘️ 浙江频道",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+    "web": "https://zmtv.cztv.com/cmsh5-share/prod/cztv-tvLive/index.html?pageId=101",
+    "origin": "Guovin/iptv-api gd/output/result.m3u；广播机构自有域名",
+    "note": "新增候选，仅公开无凭据直播地址；待云端解码检查，新西兰实际播放与地域权利仍需确认",
+    "tvg_id": "之江纪录",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "之江纪录"
   }
 ]
