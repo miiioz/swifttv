@@ -1,82 +1,122 @@
 [
   {
     "name": "浙江卫视",
-    "group": "01 主流卫视",
+    "group": "📡 卫视频道",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
     "web": "https://tv.cztv.com/",
     "origin": "Guovin 原列表；浙江广电自有域名",
-    "note": "新西兰播放及权限未实测"
+    "note": "新西兰播放及权限未实测",
+    "tvg_id": "浙江卫视",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江卫视"
   },
   {
     "name": "浙江国际",
-    "group": "01 主流卫视",
+    "group": "📡 卫视频道",
     "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
     "web": "https://tv.cztv.com/",
     "origin": "Guovin 原列表；浙江广电自有域名",
-    "note": "新西兰播放及权限未实测；另一个路径的第三方浏览器检查失败"
+    "note": "新西兰播放及权限未实测；另一个路径的第三方浏览器检查失败",
+    "tvg_id": "浙江国际",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "浙江国际"
   },
   {
     "name": "深圳卫视（4K）",
-    "group": "01 主流卫视",
+    "group": "📡 卫视频道",
     "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
     "web": "https://www.sztv.com.cn/",
     "origin": "iptv-org/iptv streams/cn.m3u；深圳广电自有域名",
-    "note": "4K 可能不适合部分设备；新西兰播放及权限未实测"
+    "note": "4K 可能不适合部分设备；新西兰播放及权限未实测",
+    "tvg_id": "深圳卫视",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "深圳卫视（4K）"
   },
   {
     "name": "凤凰中文",
-    "group": "02 中文新闻与综合",
+    "group": "🌊 港·澳·台",
     "url": "http://liveali.ifeng.com/live/FHZW.m3u8",
     "web": "https://m.ifeng.com/video/videozb?mid=MYwRG",
     "origin": "公开社区目录、凤凰自有域名；凤凰官方有中文台直播入口",
-    "note": "地址较旧；未实测。官方描述有新西兰卫星覆盖，不等于此互联网地址授权新西兰"
+    "note": "地址较旧；未实测。官方描述有新西兰卫星覆盖，不等于此互联网地址授权新西兰",
+    "tvg_id": "凤凰中文",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "凤凰中文"
   },
   {
     "name": "凤凰资讯",
-    "group": "02 中文新闻与综合",
+    "group": "🌊 港·澳·台",
     "url": "http://liveali.ifeng.com/live/FHZX.m3u8",
     "web": "https://m.ifeng.com/video/videozb?mid=MYwRG",
     "origin": "原精选合集、凤凰自有域名；凤凰官方有资讯台直播入口",
-    "note": "地址较旧；新西兰播放及权限未实测"
+    "note": "地址较旧；新西兰播放及权限未实测",
+    "tvg_id": "凤凰资讯",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "凤凰资讯"
   },
   {
     "name": "CGTN English",
-    "group": "03 英文新闻",
+    "group": "🌐 国际新闻",
     "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
     "web": "https://www.cgtn.com/tv",
     "origin": "CGTN 自有域名；i.mjh.nz GitHub issue #311；AutoM3U 12月17日服务器检测",
-    "note": "第三方服务器显示近期可访问，未实测新西兰 SwiftTV"
+    "note": "第三方服务器显示近期可访问，未实测新西兰 SwiftTV",
+    "tvg_id": "CGTN.cn",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png",
+    "logo_source": "fanmingming/live",
+    "tvg_name": "CGTN English"
   },
   {
     "name": "NHK World-Japan",
-    "group": "03 英文新闻",
+    "group": "🌐 国际新闻",
     "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8",
     "web": "https://www3.nhk.or.jp/nhkworld/en/live/",
     "origin": "iptv-org/iptv streams/jp.m3u；NHK 自有域名；Broadcast Atlas 12月17日检测",
-    "note": "国际英语频道；未实测新西兰 SwiftTV"
+    "note": "国际英语频道；未实测新西兰 SwiftTV",
+    "tvg_id": "NHKWorldJapan.jp",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
+    "logo_source": "iptv-org channel metadata",
+    "tvg_name": "NHK World-Japan"
   },
   {
     "name": "France 24 English",
-    "group": "03 英文新闻",
+    "group": "🌐 国际新闻",
     "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
     "web": "https://www.france24.com/en/live",
     "origin": "i.mjh.nz GitHub issue #311；France 24 自有域名；法国国际传媒官方确认英语国际频道",
-    "note": "未实测新西兰 SwiftTV"
+    "note": "未实测新西兰 SwiftTV",
+    "tvg_id": "France24.fr",
+    "logo": "https://i.imgur.com/u8N6uoj.png",
+    "logo_source": "iptv-org France 24 channel metadata",
+    "tvg_name": "France 24 English"
   },
   {
     "name": "TRT World",
-    "group": "03 英文新闻",
+    "group": "🌐 国际新闻",
     "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
     "web": "https://www.trtworld.com/",
     "origin": "i.mjh.nz GitHub issue #311；TRT 自有域名",
-    "note": "未实测新西兰 SwiftTV；可能非全天"
+    "note": "未实测新西兰 SwiftTV；可能非全天",
+    "tvg_id": "TRTWorld.tr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+    "logo_source": "iptv-org / Wikimedia Commons",
+    "tvg_name": "TRT World"
   },
   {
     "name": "江西电影",
-    "group": "04 电影与电视剧",
+    "group": "🎬 电影频道",
     "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
     "web": "https://www.jxtvcn.com.cn/",
     "origin": "iptv-org/iptv streams/cn.m3u；江西广电自有域名",
-    "note": "省级电影频道例外保留为候选；新西兰播放及权限未实测"
+    "note": "省级电影频道例外保留为候选；新西兰播放及权限未实测",
+    "tvg_id": "江西电影",
+    "logo": "https://www.tvchinese.net/uploads/tv/jiangxi.jpg",
+    "logo_source": "iptv-org channel metadata",
+    "tvg_name": "江西电影"
   }
 ]

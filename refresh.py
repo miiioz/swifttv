@@ -103,14 +103,31 @@ def test(item):
             decode = "decode timeout / unconfirmed"
     return item, network, decode, round(time.monotonic()-started,1)
 
+GROUP_ORDER = (
+    "📺 央视频道", "📡 卫视频道", "🌊 港·澳·台", "🌐 国际新闻",
+    "🎬 电影频道", "🏀 体育频道", "🪁 动画频道", "🇳🇿 新西兰频道",
+)
+
+def clean_attr(value):
+    return str(value).replace('"', "'").replace("\r", " ").replace("\n", " ")
+
 def render(items):
     lines = ["#EXTM3U"]
     seen_names, seen_urls = set(), set()
-    for it in items:
+    priority = {group: i for i, group in enumerate(GROUP_ORDER)}
+    for it in sorted(items, key=lambda item: priority.get(item["group"], len(priority))):
         if it["name"] in seen_names or it["url"] in seen_urls:
             continue
         seen_names.add(it["name"]); seen_urls.add(it["url"])
-        lines += [f'#EXTINF:-1 group-title="{it["group"]}",{it["name"]}', it["url"]]
+        attributes = [
+            ("tvg-id", it.get("tvg_id", it["name"])),
+            ("tvg-name", it.get("tvg_name", it["name"])),
+        ]
+        if it.get("logo", "").startswith("https://"):
+            attributes.append(("tvg-logo", it["logo"]))
+        attributes.append(("group-title", it["group"]))
+        attrs = " ".join(f'{key}="{clean_attr(value)}"' for key, value in attributes)
+        lines += [f'#EXTINF:-1 {attrs},{clean_attr(it["name"])}', it["url"]]
     return "\n".join(lines) + "\n"
 
 def publish(results, directory=ROOT, timestamp=None):
