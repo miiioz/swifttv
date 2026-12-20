@@ -1,112 +1,200 @@
 {
-  "checked_at_utc": "2026-12-20T22:28:56+00:00",
+  "checked_at_utc": "2026-12-20T23:05:35+00:00",
   "runner": "GitHub Actions or local runner; not a New Zealand playback guarantee",
-  "tested": 17,
-  "decoded": 13,
-  "published_channels": 13,
+  "tested": 21,
+  "decoded": 16,
+  "temporarily_retained": 0,
+  "published_channels": 16,
   "retained_previous_playlist": false,
   "results": [
     {
       "name": "浙江卫视",
+      "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.3
+      "seconds": 3.0,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "浙江国际",
+      "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.2
+      "seconds": 2.8,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "深圳卫视（4K）",
+      "source_url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
       "network": "HTTP 403 - unconfirmed",
       "decode": "not tested",
-      "seconds": 1.5
+      "seconds": 1.7,
+      "consecutive_failures": 1,
+      "status": "excluded"
     },
     {
       "name": "凤凰中文",
+      "source_url": "http://liveali.ifeng.com/live/FHZW.m3u8",
       "network": "Unconfirmed: URLError",
       "decode": "not tested",
-      "seconds": 0.1
+      "seconds": 0.1,
+      "consecutive_failures": 1,
+      "status": "excluded"
     },
     {
       "name": "凤凰资讯",
+      "source_url": "http://liveali.ifeng.com/live/FHZX.m3u8",
       "network": "Unconfirmed: URLError",
       "decode": "not tested",
-      "seconds": 0.1
+      "seconds": 0.1,
+      "consecutive_failures": 1,
+      "status": "excluded"
     },
     {
       "name": "CGTN English",
+      "source_url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.8
+      "seconds": 1.8,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "NHK World-Japan",
+      "source_url": "https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.2
+      "seconds": 1.2,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "France 24 English",
+      "source_url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 0.5
+      "seconds": 0.6,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "TRT World",
+      "source_url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.6
+      "seconds": 0.8,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "江西电影",
+      "source_url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
       "network": "HTTP 403 - unconfirmed",
       "decode": "not tested",
-      "seconds": 1.2
+      "seconds": 1.4,
+      "consecutive_failures": 1,
+      "status": "excluded"
     },
     {
       "name": "河北卫视",
+      "source_url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.5
+      "seconds": 3.6,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "内蒙古卫视",
+      "source_url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.5
+      "seconds": 2.8,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "浙江经济生活",
+      "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.5
+      "seconds": 2.6,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "浙江教科影视",
+      "source_url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.2
+      "seconds": 2.0,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "浙江新闻",
+      "source_url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.1
+      "seconds": 2.4,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "浙江少儿",
+      "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.7
+      "seconds": 2.6,
+      "consecutive_failures": 0,
+      "status": "decoded"
     },
     {
       "name": "之江纪录",
+      "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.7
+      "seconds": 2.6,
+      "consecutive_failures": 0,
+      "status": "decoded"
+    },
+    {
+      "name": "TVS Boxing（经典拳击）",
+      "source_url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 1.0,
+      "consecutive_failures": 0,
+      "status": "decoded"
+    },
+    {
+      "name": "TVS Classic Sports（经典体育）",
+      "source_url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 1.0,
+      "consecutive_failures": 0,
+      "status": "decoded"
+    },
+    {
+      "name": "TVS Women Sports（女子体育）",
+      "source_url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 1.0,
+      "consecutive_failures": 0,
+      "status": "decoded"
+    },
+    {
+      "name": "Red Bull TV（赛车·极限体育）",
+      "source_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "network": "HTTP 404 - unconfirmed",
+      "decode": "not tested",
+      "seconds": 0.4,
+      "consecutive_failures": 1,
+      "status": "excluded"
     }
   ]
 }
