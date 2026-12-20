@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 group-title="01 主流卫视",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="01 主流卫视",浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 group-title="03 英文新闻",CGTN English
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 group-title="03 英文新闻",NHK World-Japan

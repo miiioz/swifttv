@@ -1,8 +1,70 @@
 {
-  "checked_at_utc": null,
-  "tested": null,
-  "decoded": null,
-  "published_channels": 4,
-  "retained_previous_playlist": null,
-  "status": "Initial snapshot from prior cloud decoding; waiting for the first GitHub Actions run."
+  "checked_at_utc": "2026-12-20T21:31:46+00:00",
+  "runner": "GitHub Actions or local runner; not a New Zealand playback guarantee",
+  "tested": 10,
+  "decoded": 6,
+  "published_channels": 6,
+  "retained_previous_playlist": false,
+  "results": [
+    {
+      "name": "浙江卫视",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 3.5
+    },
+    {
+      "name": "浙江国际",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 3.4
+    },
+    {
+      "name": "深圳卫视（4K）",
+      "network": "HTTP 403 - unconfirmed",
+      "decode": "not tested",
+      "seconds": 1.8
+    },
+    {
+      "name": "凤凰中文",
+      "network": "Unconfirmed: URLError",
+      "decode": "not tested",
+      "seconds": 0.1
+    },
+    {
+      "name": "凤凰资讯",
+      "network": "Unconfirmed: URLError",
+      "decode": "not tested",
+      "seconds": 0.1
+    },
+    {
+      "name": "CGTN English",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 1.5
+    },
+    {
+      "name": "NHK World-Japan",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 1.2
+    },
+    {
+      "name": "France 24 English",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 0.8
+    },
+    {
+      "name": "TRT World",
+      "network": "HLS + live segment reached",
+      "decode": "video decoded",
+      "seconds": 0.5
+    },
+    {
+      "name": "江西电影",
+      "network": "HTTP 403 - unconfirmed",
+      "decode": "not tested",
+      "seconds": 1.4
+    }
+  ]
 }
