@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check curated broadcaster-domain candidates and publish a last-known-good playlist.
+"""Check curated public broadcaster and partner CDN candidates and publish a last-known-good playlist.
 No restreamers, tokens, credentials, VPNs or geoblock workarounds."""
 import concurrent.futures
 import datetime
@@ -131,36 +131,68 @@ def render(items):
     return "\n".join(lines) + "\n"
 
 def publish(results, directory=ROOT, timestamp=None):
-    """Publish only decoded channels; never replace a usable list with an empty one."""
+    """Publish decoded channels and retain prior successes through two transient failures."""
     directory = pathlib.Path(directory)
     target = directory / "playlist.m3u"
-    passed = [item for item, _, decode, _ in results if decode == "video decoded"]
-    if passed:
-        rendered = render(passed)
-        if not target.exists() or target.read_text(encoding="utf-8") != rendered:
+    health_path = directory / "health.json"
+    previous = target.read_text(encoding="utf-8") if target.exists() else ""
+    previous_urls = {line.strip() for line in previous.splitlines()
+                     if line.startswith(("http://", "https://"))}
+    try:
+        previous_results = json.loads(health_path.read_text(encoding="utf-8")).get("results", [])
+    except (OSError, ValueError):
+        previous_results = []
+    previous_by_url = {row["source_url"]: row for row in previous_results
+                       if row.get("source_url")}
+    passed, retained, rows = [], [], []
+    for item, network, decode, seconds in results:
+        url = item["url"]
+        decoded = decode == "video decoded"
+        failures = 0 if decoded else previous_by_url.get(url, {}).get("consecutive_failures", 0) + 1
+        if decoded:
+            passed.append(item)
+            status = "decoded"
+        elif url in previous_urls and failures < 3:
+            retained.append(item)
+            status = "retained temporarily"
+        else:
+            status = "excluded"
+        rows.append({"name": item["name"], "source_url": url, "network": network,
+                     "decode": decode, "seconds": seconds, "consecutive_failures": failures,
+                     "status": status})
+    publishable = passed + retained
+    if publishable:
+        # Preserve original candidate order inside each group.
+        included = {item["url"] for item in publishable}
+        rendered = render([item for item, _, _, _ in results if item["url"] in included])
+        if previous != rendered:
             temp = target.with_suffix(".tmp")
             temp.write_text(rendered, encoding="utf-8")
             temp.replace(target)
-    elif not target.exists() or not target.read_text(encoding="utf-8").startswith("#EXTM3U"):
-        raise RuntimeError("Zero decoded channels and no prior playlist to retain")
+    elif not previous.startswith("#EXTM3U") or not previous_urls:
+        raise RuntimeError("Zero publishable channels and no prior playlist to retain")
+    else:
+        for row in rows:
+            if row["source_url"] in previous_urls:
+                row["status"] = "retained previous snapshot"
     count = target.read_text(encoding="utf-8").count("#EXTINF:")
     health = {
         "checked_at_utc": timestamp or datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
         "runner": "GitHub Actions or local runner; not a New Zealand playback guarantee",
         "tested": len(results),
         "decoded": len(passed),
+        "temporarily_retained": len(retained),
         "published_channels": count,
-        "retained_previous_playlist": not bool(passed),
-        "results": [{"name": item["name"], "network": network, "decode": decode, "seconds": seconds}
-                    for item, network, decode, seconds in results]
+        "retained_previous_playlist": not bool(publishable),
+        "results": rows
     }
-    (directory / "health.json").write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    health_path.write_text(json.dumps(health, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return health
 
 def main():
     if not FFMPEG:
         raise SystemExit("FFmpeg is required. Playlist was not modified.")
-    print("Checking only curated official broadcaster-domain candidates.")
+    print("Checking curated broadcaster and public partner CDN candidates.")
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
         results = list(executor.map(test, CANDIDATES))
     for item, network, decode, elapsed in results:

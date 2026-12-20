@@ -202,5 +202,53 @@
     "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png",
     "logo_source": "fanmingming/live",
     "tvg_name": "之江纪录"
+  },
+  {
+    "name": "TVS Boxing（经典拳击）",
+    "group": "🏀 体育频道",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
+    "web": "https://www.watchyour.tv/channels.php",
+    "origin": "iptv-org/iptv streams/us.m3u；WatchYour.TV/TVS 免费频道目录；Tulix 官方自有 BozzTV CDN（tulix.com/scte301）",
+    "note": "经典拳击赛事及节目；非最新付费赛事直播。公开目录列出免费频道，具体网页促销及新西兰播放权限需确认。",
+    "tvg_id": "TVSBoxing.us",
+    "logo": "https://i.imgur.com/30ZoF75.png",
+    "logo_source": "iptv-org Discussion #631",
+    "tvg_name": "TVS Boxing（经典拳击）"
+  },
+  {
+    "name": "TVS Classic Sports（经典体育）",
+    "group": "🏀 体育频道",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
+    "web": "https://www.watchyour.tv/channels.php",
+    "origin": "iptv-org/iptv streams/us.m3u；WatchYour.TV/TVS 免费频道目录；Tulix 官方自有 BozzTV CDN（tulix.com/scte301）",
+    "note": "历史体育赛事及节目；新西兰播放及权限未实测。",
+    "tvg_id": "TVSClassicSports.us",
+    "logo": "https://i.imgur.com/auR0Mi6.png",
+    "logo_source": "iptv-org Discussion #631",
+    "tvg_name": "TVS Classic Sports（经典体育）"
+  },
+  {
+    "name": "TVS Women Sports（女子体育）",
+    "group": "🏀 体育频道",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
+    "web": "https://www.watchyour.tv/channels.php",
+    "origin": "iptv-org/iptv streams/us.m3u；WatchYour.TV/TVS 免费频道目录；Tulix 官方自有 BozzTV CDN（tulix.com/scte301）",
+    "note": "女子体育节目；不保证正赛直播；新西兰播放及权限未实测。",
+    "tvg_id": "TVSWomenSports.us",
+    "logo": "https://i.imgur.com/8hC4PfF.png",
+    "logo_source": "iptv-org Discussion #631",
+    "tvg_name": "TVS Women Sports（女子体育）"
+  },
+  {
+    "name": "Red Bull TV（赛车·极限体育）",
+    "group": "🏀 体育频道",
+    "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+    "web": "https://www.redbull.tv/en_NZ",
+    "origin": "iptv-org/iptv streams/at.m3u，非指定地区的 SD 频道条目；Red Bull Media Network Akamai CDN；Red Bull TV 新西兰官方免费应用",
+    "note": "赛车、山地自行车、冲浪和极限体育等；直播、回放与集锦混合，不保证指定赛事直播；新西兰 SwiftTV 未实测。",
+    "tvg_id": "RedBullTV.at",
+    "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/redbulltv.png",
+    "logo_source": "jnk22/kodinerds-iptv",
+    "tvg_name": "Red Bull TV（赛车·极限体育）"
   }
 ]
