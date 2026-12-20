@@ -1,0 +1,39 @@
+name: Refresh SwiftTV playlist
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'candidates.json'
+      - 'refresh.py'
+      - '.github/workflows/refresh.yml'
+  schedule:
+    - cron: '23 16 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: swifttv-playlist-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure FFmpeg is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+      - name: Check live media and video decoding
+        run: python3 refresh.py
+      - name: Publish updated list and check results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u health.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh SwiftTV checked playlist"
+            git push
+          fi
