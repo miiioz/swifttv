@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": null,
+  "tested": null,
+  "decoded": null,
+  "published_channels": 4,
+  "retained_previous_playlist": null,
+  "status": "Initial snapshot from prior cloud decoding; waiting for the first GitHub Actions run."
+}
