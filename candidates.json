@@ -1,0 +1,82 @@
+[
+  {
+    "name": "浙江卫视",
+    "group": "01 主流卫视",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "web": "https://tv.cztv.com/",
+    "origin": "Guovin 原列表；浙江广电自有域名",
+    "note": "新西兰播放及权限未实测"
+  },
+  {
+    "name": "浙江国际",
+    "group": "01 主流卫视",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+    "web": "https://tv.cztv.com/",
+    "origin": "Guovin 原列表；浙江广电自有域名",
+    "note": "新西兰播放及权限未实测；另一个路径的第三方浏览器检查失败"
+  },
+  {
+    "name": "深圳卫视（4K）",
+    "group": "01 主流卫视",
+    "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+    "web": "https://www.sztv.com.cn/",
+    "origin": "iptv-org/iptv streams/cn.m3u；深圳广电自有域名",
+    "note": "4K 可能不适合部分设备；新西兰播放及权限未实测"
+  },
+  {
+    "name": "凤凰中文",
+    "group": "02 中文新闻与综合",
+    "url": "http://liveali.ifeng.com/live/FHZW.m3u8",
+    "web": "https://m.ifeng.com/video/videozb?mid=MYwRG",
+    "origin": "公开社区目录、凤凰自有域名；凤凰官方有中文台直播入口",
+    "note": "地址较旧；未实测。官方描述有新西兰卫星覆盖，不等于此互联网地址授权新西兰"
+  },
+  {
+    "name": "凤凰资讯",
+    "group": "02 中文新闻与综合",
+    "url": "http://liveali.ifeng.com/live/FHZX.m3u8",
+    "web": "https://m.ifeng.com/video/videozb?mid=MYwRG",
+    "origin": "原精选合集、凤凰自有域名；凤凰官方有资讯台直播入口",
+    "note": "地址较旧；新西兰播放及权限未实测"
+  },
+  {
+    "name": "CGTN English",
+    "group": "03 英文新闻",
+    "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+    "web": "https://www.cgtn.com/tv",
+    "origin": "CGTN 自有域名；i.mjh.nz GitHub issue #311；AutoM3U 12月17日服务器检测",
+    "note": "第三方服务器显示近期可访问，未实测新西兰 SwiftTV"
+  },
+  {
+    "name": "NHK World-Japan",
+    "group": "03 英文新闻",
+    "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8",
+    "web": "https://www3.nhk.or.jp/nhkworld/en/live/",
+    "origin": "iptv-org/iptv streams/jp.m3u；NHK 自有域名；Broadcast Atlas 12月17日检测",
+    "note": "国际英语频道；未实测新西兰 SwiftTV"
+  },
+  {
+    "name": "France 24 English",
+    "group": "03 英文新闻",
+    "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+    "web": "https://www.france24.com/en/live",
+    "origin": "i.mjh.nz GitHub issue #311；France 24 自有域名；法国国际传媒官方确认英语国际频道",
+    "note": "未实测新西兰 SwiftTV"
+  },
+  {
+    "name": "TRT World",
+    "group": "03 英文新闻",
+    "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+    "web": "https://www.trtworld.com/",
+    "origin": "i.mjh.nz GitHub issue #311；TRT 自有域名",
+    "note": "未实测新西兰 SwiftTV；可能非全天"
+  },
+  {
+    "name": "江西电影",
+    "group": "04 电影与电视剧",
+    "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+    "web": "https://www.jxtvcn.com.cn/",
+    "origin": "iptv-org/iptv streams/cn.m3u；江西广电自有域名",
+    "note": "省级电影频道例外保留为候选；新西兰播放及权限未实测"
+  }
+]
