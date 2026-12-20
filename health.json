@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T23:05:35+00:00",
+  "checked_at_utc": "2026-12-20T23:06:52+00:00",
   "runner": "GitHub Actions or local runner; not a New Zealand playback guarantee",
   "tested": 21,
   "decoded": 16,
@@ -12,7 +12,7 @@
       "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.0,
+      "seconds": 3.6,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -21,7 +21,7 @@
       "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.8,
+      "seconds": 3.4,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -31,7 +31,7 @@
       "network": "HTTP 403 - unconfirmed",
       "decode": "not tested",
       "seconds": 1.7,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "excluded"
     },
     {
@@ -40,7 +40,7 @@
       "network": "Unconfirmed: URLError",
       "decode": "not tested",
       "seconds": 0.1,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "excluded"
     },
     {
@@ -49,7 +49,7 @@
       "network": "Unconfirmed: URLError",
       "decode": "not tested",
       "seconds": 0.1,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "excluded"
     },
     {
@@ -57,7 +57,7 @@
       "source_url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.8,
+      "seconds": 1.1,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -66,7 +66,7 @@
       "source_url": "https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.2,
+      "seconds": 1.8,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -84,7 +84,7 @@
       "source_url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 0.8,
+      "seconds": 0.9,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -93,8 +93,8 @@
       "source_url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
       "network": "HTTP 403 - unconfirmed",
       "decode": "not tested",
-      "seconds": 1.4,
-      "consecutive_failures": 1,
+      "seconds": 1.7,
+      "consecutive_failures": 2,
       "status": "excluded"
     },
     {
@@ -102,7 +102,7 @@
       "source_url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 3.6,
+      "seconds": 4.6,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -111,7 +111,7 @@
       "source_url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.8,
+      "seconds": 3.8,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -120,7 +120,7 @@
       "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.6,
+      "seconds": 2.7,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -129,7 +129,7 @@
       "source_url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.0,
+      "seconds": 2.3,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -138,7 +138,7 @@
       "source_url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.4,
+      "seconds": 2.5,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -147,7 +147,7 @@
       "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.6,
+      "seconds": 2.8,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -156,7 +156,7 @@
       "source_url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 2.6,
+      "seconds": 3.1,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -165,7 +165,7 @@
       "source_url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.0,
+      "seconds": 0.9,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -174,7 +174,7 @@
       "source_url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
       "network": "HLS + live segment reached",
       "decode": "video decoded",
-      "seconds": 1.0,
+      "seconds": 0.9,
       "consecutive_failures": 0,
       "status": "decoded"
     },
@@ -189,7 +189,7 @@
     },
     {
       "name": "Red Bull TV（赛车·极限体育）",
-      "source_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "source_url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
       "network": "HTTP 404 - unconfirmed",
       "decode": "not tested",
       "seconds": 0.4,
