@@ -242,10 +242,10 @@
   {
     "name": "Red Bull TV（赛车·极限体育）",
     "group": "🏀 体育频道",
-    "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+    "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
     "web": "https://www.redbull.tv/en_NZ",
-    "origin": "iptv-org/iptv streams/at.m3u，非指定地区的 SD 频道条目；Red Bull Media Network Akamai CDN；Red Bull TV 新西兰官方免费应用",
-    "note": "赛车、山地自行车、冲浪和极限体育等；直播、回放与集锦混合，不保证指定赛事直播；新西兰 SwiftTV 未实测。",
+    "origin": "iptv-org/iptv streams/at.m3u / issue #34705，非指定地区的 SD 720p 频道条目；Red Bull Media Network Akamai CDN；Red Bull TV 新西兰官方免费应用",
+    "note": "赛车、山地自行车、冲浪和极限体育等；直播、回放与集锦混合，不保证指定赛事直播；新西兰 SwiftTV 未实测。 原 master.m3u8 云端返回 HTTP 404，改用目录另列的 720p 地址复测。",
     "tvg_id": "RedBullTV.at",
     "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/redbulltv.png",
     "logo_source": "jnk22/kodinerds-iptv",
