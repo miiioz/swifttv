@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Check curated public broadcaster and partner CDN candidates and publish a last-known-good playlist.
-No restreamers, tokens, credentials, VPNs or geoblock workarounds."""
+"""Check curated public broadcaster, partner CDN and documented community candidates.
+No tokens, credentials, paid channels, VPNs or geoblock workarounds."""
 import concurrent.futures
 import datetime
 import json
@@ -115,7 +115,11 @@ def render(items):
     lines = ["#EXTM3U"]
     seen_names, seen_urls = set(), set()
     priority = {group: i for i, group in enumerate(GROUP_ORDER)}
-    for it in sorted(items, key=lambda item: priority.get(item["group"], len(priority))):
+    def order(item):
+        group = priority.get(item["group"], len(priority))
+        cctv = re.match(r"CCTV-(\d+)(\+)?", item["name"]) if item["group"] == "📺 央视频道" else None
+        return (group, int(cctv.group(1)) if cctv else 0, bool(cctv.group(2)) if cctv else False)
+    for it in sorted(items, key=order):
         if it["name"] in seen_names or it["url"] in seen_urls:
             continue
         seen_names.add(it["name"]); seen_urls.add(it["url"])
@@ -160,10 +164,19 @@ def publish(results, directory=ROOT, timestamp=None):
         rows.append({"name": item["name"], "source_url": url, "network": network,
                      "decode": decode, "seconds": seconds, "consecutive_failures": failures,
                      "status": status})
-    publishable = passed + retained
+    # Prefer freshly decoded alternatives to any temporarily retained source.
+    # For two passing sources, keep the URL already published to avoid needless churn.
+    chosen = {}
+    for item in passed:
+        name = item["name"]
+        if name not in chosen or (item["url"] in previous_urls and chosen[name]["url"] not in previous_urls):
+            chosen[name] = item
+    for item in retained:
+        chosen.setdefault(item["name"], item)
+    publishable = list(chosen.values())
+    included = {item["url"] for item in publishable}
     if publishable:
-        # Preserve original candidate order inside each group.
-        included = {item["url"] for item in publishable}
+        # Preserve original candidate order inside each group, sorted by CCTV number in render().
         rendered = render([item for item, _, _, _ in results if item["url"] in included])
         if previous != rendered:
             temp = target.with_suffix(".tmp")
@@ -181,7 +194,7 @@ def publish(results, directory=ROOT, timestamp=None):
         "runner": "GitHub Actions or local runner; not a New Zealand playback guarantee",
         "tested": len(results),
         "decoded": len(passed),
-        "temporarily_retained": len(retained),
+        "temporarily_retained": sum(item["url"] in included for item in retained),
         "published_channels": count,
         "retained_previous_playlist": not bool(publishable),
         "results": rows
@@ -192,7 +205,7 @@ def publish(results, directory=ROOT, timestamp=None):
 def main():
     if not FFMPEG:
         raise SystemExit("FFmpeg is required. Playlist was not modified.")
-    print("Checking curated broadcaster and public partner CDN candidates.")
+    print("Checking curated broadcaster, partner CDN and documented public community candidates.")
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
         results = list(executor.map(test, CANDIDATES))
     for item, network, decode, elapsed in results:
