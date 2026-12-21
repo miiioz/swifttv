@@ -12,4 +12,10 @@
 | 新西兰综合体育 | [Sky Open](https://www.skysport.co.nz/skyopen) | 选定的澳网、足球、橄榄球、赛车等免费节目，具体以节目表为准。 |
 | 赛车与极限运动 | [Red Bull TV NZ](https://www.redbull.tv/en_NZ) | 免费赛事直播、录像及节目。 |
 
+| 篮球 NBA | [ESPN on Disney+ NZ](https://www.disneyplus.com/en-nz/explore/articles/where-to-watch-nba) · [Sky Sport](https://www.sky.co.nz/sports/basketball) | NZ 赛季正赛需符合订阅规则，不提供收费直播流。 |
+| 篮球 NBA | [NBA 官方免费经典赛事](https://support.watch.nba.com/hc/en-us/articles/28006218859415-Classic-Games-and-Original-NBA-Content) | 注册免费 NBA ID 后观看部分经典完整赛事，非当前正赛。 |
+| Rugby Union | [RugbyPass TV](https://info.rugbypass.tv/faqs) | World Rugby 官方免费服务，直播取决于地区授权；经典录像、集锦免费注册。 |
+| 网球 | [Tennis+](https://ausopen.com/tennisplus) · [Samsung TV Plus NZ](https://www.samsung.com/nz/tvs/smart-tv/samsung-tv-plus/) | Tennis Australia 免费经典澳网频道，官方 NZ Samsung TV Plus 提供；尚未确认稳定公开 M3U。 |
+| 板球 | [Cricket Gold](https://web.cricket-australia.pulselive.com/cricket-gold) | Cricket Australia 官方 24/7 免费频道，经典及部分直播。 |
+
 固定 M3U 候选检测通过后会出现在 **🏀 体育频道**。未确认适合 NZ 的公开稳定地址或只提供临时/登录/付费直播的平台，仅保留上述官方观看入口。
