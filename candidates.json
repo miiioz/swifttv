@@ -798,5 +798,29 @@
     "tvg_name": "CCTV-17 农业农村",
     "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV17.png",
     "logo_source": "fanmingming/live"
+  },
+  {
+    "name": "CCTV-16 奥林匹克",
+    "group": "📺 央视频道",
+    "url": "http://liveop.cctv.cn/hls/CCTV16HD/playlist.m3u8",
+    "web": "https://tv.cctv.com/live/cctv16/",
+    "origin": "mifia/tvbox live.txt 公开候选；央视域名",
+    "note": "公开目录中标注央视体育奥林匹克频道；不添加凭据或绕过地址限制，NZ 和节目内容需实测。",
+    "tvg_id": "CCTV-16",
+    "tvg_name": "CCTV-16 奥林匹克",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png",
+    "logo_source": "fanmingming/live"
+  },
+  {
+    "name": "CCTV-16 奥林匹克",
+    "group": "📺 央视频道",
+    "url": "http://198.204.228.26/live/cctv16hd.m3u8",
+    "web": "https://tv.cctv.com/live/cctv16/",
+    "origin": "anaer/Meow meow.json；250992941/TV output/result.m3u；公开社区目录交叉收录",
+    "note": "第三方公开社区候选；未独立核实运营方、转播许可、节目内容或 NZ 播放，仅进行技术解码测试，不添加凭据、不绕过限制。",
+    "tvg_id": "CCTV-16",
+    "tvg_name": "CCTV-16 奥林匹克",
+    "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png",
+    "logo_source": "fanmingming/live"
   }
 ]
